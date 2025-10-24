@@ -1,0 +1,6 @@
+running with one thread: depth=5
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 32, Strassen's (s) =   1.7850 s, Standard =   3.7759 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+slurmstepd: error: *** JOB 16853499 ON c107 CANCELLED AT 2025-10-23T15:41:28 ***

@@ -1,0 +1,55 @@
+running with one thread: depth=5
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 32, Strassen's (s) =   1.5475 s, Standard =   3.3472 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 2048, Leaf matrix size = 32, Strassen's (s) =   8.3035 s, Standard =  38.0511 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 4096, Leaf matrix size = 32, Strassen's (s) =  55.5652 s, Standard = 621.8453 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16853504/slurm_script: line 28: 273550 Killed                  ./strassen_parallel.exe 13 5
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16853504/slurm_script: line 29: 273834 Killed                  ./strassen_parallel.exe 14 5
+running with one thread: depth=6
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 64, Strassen's (s) =   1.3522 s, Standard =   3.1048 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 2048, Leaf matrix size = 64, Strassen's (s) =   5.6167 s, Standard =  29.4917 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 4096, Leaf matrix size = 64, Strassen's (s) =  38.6783 s, Standard = 638.8171 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 8192, Leaf matrix size = 64, Strassen's (s) = 283.3374 s, Standard = 6530.6590 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16853504/slurm_script: line 36: 279174 Killed                  ./strassen_parallel.exe 14 6
+running with one thread: depth=7
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 128, Strassen's (s) =   1.0281 s, Standard =   2.8006 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 2048, Leaf matrix size = 128, Strassen's (s) =   5.8253 s, Standard =  32.8661 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 4096, Leaf matrix size = 128, Strassen's (s) =  35.2046 s, Standard = 633.0094 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 8192, Leaf matrix size = 128, Strassen's (s) = 245.1451 s, Standard = 6450.4853 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16853504/slurm_script: line 43: 284644 Killed                  ./strassen_parallel.exe 14 7
+running with one thread: depth=8
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 256, Strassen's (s) =   0.8535 s, Standard =   3.6031 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 2048, Leaf matrix size = 256, Strassen's (s) =   5.8669 s, Standard =  38.6472 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 4096, Leaf matrix size = 256, Strassen's (s) =  36.3242 s, Standard = 629.1261 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.

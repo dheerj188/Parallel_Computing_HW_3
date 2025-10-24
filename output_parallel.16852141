@@ -1,0 +1,23 @@
+running with 48 threads, reccursion depth: 16
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 48 threads
+Matrix size = 1024, Leaf matrix size = 16, Strassen's (s) =   2.5341 s, Standard =   0.5900 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16852141/slurm_script: line 28: 2306315 Killed                  ./strassen_parallel.exe 11 4
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16852141/slurm_script: line 29: 2306365 Killed                  ./strassen_parallel.exe 12 4
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16852141/slurm_script: line 30: 2306430 Killed                  ./strassen_parallel.exe 13 4
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16852141/slurm_script: line 31: 2306478 Killed                  ./strassen_parallel.exe 14 4
+running with 48 threads, reccursion depth: 32
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 48 threads
+Matrix size = 1024, Leaf matrix size = 32, Strassen's (s) =   1.2586 s, Standard =   0.3149 s, Error = 0
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16852141/slurm_script: line 36: 2306576 Killed                  ./strassen_parallel.exe 11 5
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16852141/slurm_script: line 37: 2306624 Killed                  ./strassen_parallel.exe 12 5
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+slurmstepd: error: *** JOB 16852141 ON c373 CANCELLED AT 2025-10-23T12:39:49 ***
+slurmstepd: error: Detected 6 oom_kill events in StepId=16852141.batch. Some of the step tasks have been OOM Killed.

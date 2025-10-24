@@ -1,0 +1,21 @@
+=================== Running with 1 threads ============================
+running with one thread: depth=4
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 256, Strassen's (s) =   0.8494 s, Standard =   3.6070 s, Error = 0
+running with one thread: depth=5
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 2048, Leaf matrix size = 256, Strassen's (s) =   5.6479 s, Standard =  26.3985 s, Error = 0
+running with one thread: depth=6
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 4096, Leaf matrix size = 256, Strassen's (s) =  35.9303 s, Standard = 613.7701 s, Error = 0
+running with one thread: depth=7
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 8192, Leaf matrix size = 256, Strassen's (s) = 250.0713 s, Standard = 6414.8677 s, Error = 0
+running with one thread: depth=8
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+/var/spool/slurmd/job16857064/slurm_script: line 40: 1939913 Killed                  ./strassen_parallel.exe 14 8
+slurmstepd: error: Detected 1 oom_kill event in StepId=16857064.batch. Some of the step tasks have been OOM Killed.

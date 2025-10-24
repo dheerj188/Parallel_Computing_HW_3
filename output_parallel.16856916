@@ -1,0 +1,50 @@
+=================== Running with 48 threads ============================
+running with one thread: depth=4
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 48 threads
+Matrix size = 1024, Leaf matrix size = 16, Strassen's (s) =   2.0764 s, Standard =   0.1355 s, Error = 0
+running with one thread: depth=5
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 48 threads
+Matrix size = 1024, Leaf matrix size = 32, Strassen's (s) =   1.0100 s, Standard =   0.0690 s, Error = 0
+running with one thread: depth=6
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 48 threads
+Matrix size = 1024, Leaf matrix size = 64, Strassen's (s) =   0.4443 s, Standard =   0.5029 s, Error = 0
+running with one thread: depth=7
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 48 threads
+Matrix size = 1024, Leaf matrix size = 128, Strassen's (s) =   0.7124 s, Standard =   0.7705 s, Error = 0
+running with one thread: depth=8
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 48 threads
+Matrix size = 1024, Leaf matrix size = 256, Strassen's (s) =   0.9754 s, Standard =   1.0443 s, Error = 0
+running with one thread: depth=9
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 48 threads
+Matrix size = 1024, Leaf matrix size = 512, Strassen's (s) =   2.8796 s, Standard =   0.9482 s, Error = 0
+=================== Running with 1 threads ============================
+running with one thread: depth=4
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 16, Strassen's (s) =   2.8762 s, Standard =   3.7868 s, Error = 0
+running with one thread: depth=5
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 32, Strassen's (s) =   2.0051 s, Standard =   2.9625 s, Error = 0
+running with one thread: depth=6
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 64, Strassen's (s) =   0.7947 s, Standard =   3.7423 s, Error = 0
+running with one thread: depth=7
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 128, Strassen's (s) =   1.4904 s, Standard =   3.4160 s, Error = 0
+running with one thread: depth=8
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 256, Strassen's (s) =   1.1577 s, Standard =   3.0903 s, Error = 0
+running with one thread: depth=9
+OMP: Info #277: omp_set_nested routine deprecated, please use omp_set_max_active_levels instead.
+Running with 1 threads
+Matrix size = 1024, Leaf matrix size = 512, Strassen's (s) =   2.6995 s, Standard =   3.4527 s, Error = 0
